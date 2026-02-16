@@ -1,0 +1,17 @@
+# Entornos virtuales
+venv/
+backend_FF/venv/
+
+# Python
+_pycache_/
+*.pyc
+*.sqlite3
+*.db
+
+# Variables de entorno
+.env
+
+# Node
+node_modules/
+
+# Build Vu
